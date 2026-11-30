@@ -1,0 +1,5 @@
+flask>=3.0.0
+werkzeug>=3.0.0
+-e ./packages/markitdown[all]
+-e ./packages/markitdown-ocr
+-e ./packages/markitdown-mcp
